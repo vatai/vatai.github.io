@@ -6,7 +6,7 @@ nav: true
 nav_order: 6
 ---
 
-- 2026-12-22 **FugakuNEXT" Application Development Seminar**: Who’s Driving? Coding Agents, Harnesses, and Keeping Your Hands on the Wheel ([pptx](../assets/talks/20261222-agents.pptx), [pdf](../assets/talks/20261222-agents.pdf), [source](https://github.com/r-ccs-hpais/fn-agent-tutorial))
+- 2026-12-22 **FugakuNEXT Application Development Seminar**: Who’s Driving? Coding Agents, Harnesses, and Keeping Your Hands on the Wheel ([pptx](../assets/talks/20261222-agents.pptx), [pdf](../assets/talks/20261222-agents.pdf), [source](https://github.com/r-ccs-hpais/fn-agent-tutorial))
 
 - 2026-08-20 **2026 APAC HPC-AI Competition**: [AI-Track](../assets/talks/qwen-lecture.org)
 
